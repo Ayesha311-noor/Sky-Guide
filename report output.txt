@@ -1,0 +1,66 @@
+Requirement already satisfied: groq in /usr/local/lib/python3.12/dist-packages (0.37.1)
+Requirement already satisfied: anyio<5,>=3.5.0 in /usr/local/lib/python3.12/dist-packages (from groq) (4.12.1)
+Requirement already satisfied: distro<2,>=1.7.0 in /usr/local/lib/python3.12/dist-packages (from groq) (1.9.0)
+Requirement already satisfied: httpx<1,>=0.23.0 in /usr/local/lib/python3.12/dist-packages (from groq) (0.28.1)
+Requirement already satisfied: pydantic<3,>=1.9.0 in /usr/local/lib/python3.12/dist-packages (from groq) (2.11.10)
+Requirement already satisfied: sniffio in /usr/local/lib/python3.12/dist-packages (from groq) (1.3.1)
+Requirement already satisfied: typing-extensions<5,>=4.10 in /usr/local/lib/python3.12/dist-packages (from groq) (4.15.0)
+Requirement already satisfied: idna>=2.8 in /usr/local/lib/python3.12/dist-packages (from anyio<5,>=3.5.0->groq) (3.11)
+Requirement already satisfied: certifi in /usr/local/lib/python3.12/dist-packages (from httpx<1,>=0.23.0->groq) (2026.2.25)
+Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.12/dist-packages (from httpx<1,>=0.23.0->groq) (1.0.9)
+Requirement already satisfied: h11>=0.16 in /usr/local/lib/python3.12/dist-packages (from httpcore==1.*->httpx<1,>=0.23.0->groq) (0.16.0)
+Requirement already satisfied: annotated-types>=0.6.0 in /usr/local/lib/python3.12/dist-packages (from pydantic<3,>=1.9.0->groq) (0.7.0)
+Requirement already satisfied: pydantic-core==2.33.2 in /usr/local/lib/python3.12/dist-packages (from pydantic<3,>=1.9.0->groq) (2.33.2)
+Requirement already satisfied: typing-inspection>=0.4.0 in /usr/local/lib/python3.12/dist-packages (from pydantic<3,>=1.9.0->groq) (0.4.2)
+### AI Kaam Shuru Kar Raha Hai... ###
+
+###############################
+##   DUBAI TRAVEL REPORT    ##
+###############################
+
+**Dubai Travel Itinerary Report**
+
+**Introduction:**
+Dubai, a city of opulence and innovation, is a must-visit destination for any traveler. This 5-day travel itinerary is designed to provide a comprehensive and affordable experience, incorporating budget-friendly accommodations, top tourist attractions, and authentic local cuisine.
+
+**Day 1: Arrival and Acclimation**
+
+* **Accommodation:** Check-in at the **Ibis Dubai Al Barsha** (approx. $60 per night), a budget-friendly hotel with modern amenities.
+* **Morning:** Arrive at Dubai International Airport and take a taxi to the hotel (approx. $15).
+* **Afternoon:** Visit the **Dubai Museum** (approx. $3.50 entry fee) to gain insight into the city's history and culture.
+* **Evening:** Head to the **Al Dhiyafa Road** for a traditional Arabic dinner at **Al Mallah** (approx. $10 per meal), a local favorite serving delicious shawarma and kebabs.
+
+**Day 2: Iconic Landmarks**
+
+* **Morning:** Visit the **Burj Khalifa** (approx. $30 entry fee), the world's tallest building, and take in breathtaking views of the city from the observation deck.
+* **Afternoon:** Explore the **Dubai Mall** (free entry), one of the largest shopping centers in the world, featuring an impressive array of shops, restaurants, and entertainment options.
+* **Evening:** Enjoy a traditional Arabic coffee and dessert at **Arabian Tea House** (approx. $5 per person), a charming café in the historic Al Fahidi district.
+
+**Day 3: Cultural Experiences**
+
+* **Morning:** Take a **Desert Safari** (approx. $50 per person), a thrilling adventure that includes dune bashing, camel riding, and a visit to a Bedouin camp.
+* **Afternoon:** Visit the **Jumeirah Mosque** (approx. $10 entry fee), a stunning example of Islamic architecture, and learn about the city's rich cultural heritage.
+* **Evening:** Savor a delicious Indian meal at **Ravi Restaurant** (approx. $15 per meal), a popular eatery in the Al Karama district.
+
+**Day 4: Waterfront and Beaches**
+
+* **Morning:** Visit the **Palm Jumeirah** (free entry), a iconic man-made island with stunning views of the Arabian Gulf.
+* **Afternoon:** Relax on the **Jumeirah Beach** (free entry), a picturesque stretch of coastline with crystal-clear waters and powdery white sand.
+* **Evening:** Enjoy a seafood dinner at **Bu Qtair** (approx. $20 per meal), a beachside restaurant serving fresh and flavorful dishes.
+
+**Day 5: Traditional Souks and Shopping**
+
+* **Morning:** Explore the **Gold Souk** (free entry), a bustling marketplace filled with glittering gold and silver jewelry.
+* **Afternoon:** Visit the **Spice Souk** (free entry), a fragrant and colorful market offering a wide range of exotic spices and herbs.
+* **Evening:** Return to the **Al Dhiyafa Road** for a farewell dinner at **Al Tawasol** (approx. $15 per meal), a local favorite serving traditional Arabic cuisine.
+
+**Budget Breakdown:**
+
+* Accommodation: $300 (avg. $60 per night for 5 nights)
+* Transportation: $50 (taxis and metro)
+* Food and drink: $200 (avg. $40 per day for meals and snacks)
+* Attractions and activities: $150 (avg. $30 per day for entry fees and tours)
+* Total: $700
+
+**Conclusion:**
+This 5-day travel itinerary provides a comprehensive and affordable experience in Dubai, incorporating budget-friendly accommodations, top tourist attractions, and authentic local cuisine. With a total budget of $700, travelers can enjoy the city's iconic landmarks, cultural experiences, and traditional souks, while savoring delicious local food and drinks.

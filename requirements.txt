@@ -1,0 +1,9 @@
+# Install CrewAI with tools - it will handle most dependencies
+crewai[tools]
+
+# Additional utilities
+python-dotenv
+pandas
+tiktoken
+streamlit
+groq
